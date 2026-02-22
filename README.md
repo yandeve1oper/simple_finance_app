@@ -97,4 +97,4 @@ Tests use `flutter_test` + `mocktail` (without `bloc_test` due to `analyzer` ver
 
 ## Time Spent
 
-~3 hours
+~3 hours 45 minutes
